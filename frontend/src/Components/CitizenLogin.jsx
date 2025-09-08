@@ -45,7 +45,7 @@ const CitizenLogin = () => {
     <div className="container">
       <div className="card fade-in">
         <div className="header">
-          <h1>🏛️ CitizenConnect</h1>
+          <h1>🏛️ CivicConnect</h1>
           <p>Secure & Transparent Civic Engagement Platform</p>
         </div>
 
